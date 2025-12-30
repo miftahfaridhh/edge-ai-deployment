@@ -1,0 +1,68 @@
+{
+  "compression_summary": {
+    "date": "2025-12-30",
+    "status": "completed"
+  },
+  "yolov8_models": {
+    "original": {
+      "object_detection": "12.26 MB",
+      "ppe": "12.26 MB",
+      "analytics": "12.26 MB"
+    },
+    "fp16": {
+      "object_detection": "6.19 MB",
+      "ppe": "6.19 MB",
+      "security": "6.19 MB",
+      "analytics": "6.19 MB",
+      "alpr": "6.19 MB"
+    },
+    "int8": {
+      "object_detection": "3.34 MB",
+      "ppe": "3.34 MB",
+      "security": "3.34 MB",
+      "analytics": "3.34 MB",
+      "alpr": "3.34 MB"
+    }
+  },
+  "insightface": {
+    "buffalo_l": {
+      "1k3d68.onnx": "137.0 MB",
+      "2d106det.onnx": "4.8 MB",
+      "w600k_r50.onnx": "166.3 MB",
+      "genderage.onnx": "1.3 MB",
+      "det_10g.onnx": "16.1 MB"
+    },
+    "buffalo_s": {
+      "1k3d68.onnx": "137.0 MB",
+      "det_500m.onnx": "2.4 MB",
+      "2d106det.onnx": "4.8 MB",
+      "genderage.onnx": "1.3 MB",
+      "w600k_mbf.onnx": "13.0 MB"
+    },
+    "buffalo_s_int8": {
+      "genderage_int8.onnx": "0.4 MB",
+      "1k3d68_int8.onnx": "34.6 MB",
+      "2d106det_int8.onnx": "1.3 MB",
+      "w600k_mbf_int8.onnx": "3.4 MB",
+      "det_500m_int8.onnx": "0.7 MB"
+    }
+  },
+  "easyocr": {
+    "craft_mlt_25k.pth": "79.3 MB",
+    "english_g2.pth": "14.4 MB"
+  },
+  "totals": {
+    "yolov8_original": "36.8 MB",
+    "yolov8_fp16": "30.9 MB",
+    "yolov8_int8": "16.7 MB",
+    "insightface_buffalo_l": "325.5 MB",
+    "insightface_buffalo_s": "158.4 MB",
+    "insightface_int8": "40.3 MB",
+    "easyocr": "93.7 MB"
+  },
+  "summary": {
+    "original_total": "456.0 MB",
+    "optimized_total": "150.8 MB",
+    "total_reduction": "66.9%"
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "name": "yolov8n_coco128.onnx",
+    "path": "/home/palideu/self-project/edge-ai-object-detection/models/onnx/yolov8n_coco128.onnx",
+    "size_mb": 12.255866050720215,
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "input_name": "images",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "mean_ms": 35.42824230156839,
+    "std_ms": 1.0788967386967365,
+    "min_ms": 33.594539389014244,
+    "max_ms": 38.689584005624056,
+    "p50_ms": 35.35054414533079,
+    "p95_ms": 37.14696180541068,
+    "p99_ms": 38.24060482438654,
+    "fps": 28.226068668264993
+  },
+  {
+    "name": "yolov8n_object_detection_int8.onnx",
+    "path": "/home/palideu/self-project/edge-ai-deployment/models/compressed/int8/yolov8n_object_detection_int8.onnx",
+    "size_mb": 3.3419113159179688,
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "input_name": "images",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "mean_ms": 53.769380394369364,
+    "std_ms": 0.6591549464109644,
+    "min_ms": 52.58669704198837,
+    "max_ms": 55.81051483750343,
+    "p50_ms": 53.60897118225694,
+    "p95_ms": 55.01793920993805,
+    "p99_ms": 55.56267813779414,
+    "fps": 18.597945385748172
+  }
+]
